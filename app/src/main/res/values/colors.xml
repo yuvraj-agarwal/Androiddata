@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ink">#0B1F2A</color>
+    <color name="lagoon">#0E7C7B</color>
+    <color name="coral">#E4572E</color>
+    <color name="sand">#F3EFE7</color>
+    <color name="mist">#D7E6E5</color>
+    <color name="ic_launcher_background">#0B1F2A</color>
+</resources>

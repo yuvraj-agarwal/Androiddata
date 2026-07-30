@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TouchLab</string>
+    <string name="consent_title">UX research participation</string>
+    <string name="privacy_summary">TouchLab collects interaction data only after you opt in. You can export or erase everything at any time.</string>
+</resources>
