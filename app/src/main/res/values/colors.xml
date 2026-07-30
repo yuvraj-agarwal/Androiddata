@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="pulse_ink">#0B1F1A</color>
+    <color name="pulse_teal">#0F6B5C</color>
+    <color name="pulse_mint">#7DE2C8</color>
+    <color name="pulse_sand">#E8F2EE</color>
+    <color name="pulse_coral">#E86A4A</color>
+    <color name="ic_launcher_background">#0F6B5C</color>
+</resources>

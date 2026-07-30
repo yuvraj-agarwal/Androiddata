@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PulseLab Collector</string>
+    <string name="consent_title">Research data collection</string>
+    <string name="consent_body">PulseLab collects interaction and sensor data only inside this app, only after you opt in, and stores it on-device unless you export it. It does not read other apps, keyboards, or system-wide touches.</string>
+    <string name="privacy_notice">For UX research and analytics with participant consent. Export and delete your data anytime.</string>
+</resources>
