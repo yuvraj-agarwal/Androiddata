@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!--
+      This app intentionally requests NO permissions.
+
+      In particular there is no android.permission.INTERNET permission, so the
+      collected interaction data physically cannot leave the device over the
+      network. Export happens only through the system share sheet when the user
+      explicitly taps "Export", handing the file to an app they choose.
+
+      There is also no accessibility service, no foreground/background service,
+      no screen capture, no location, no contacts, no microphone, and no
+      READ_* permissions. Data minimization is enforced structurally, not just
+      by policy.
+    -->
+
+    <application
+        android:name=".ConsentFirstApp"
+        android:allowBackup="false"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.ConsentFirst">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:theme="@style/Theme.ConsentFirst">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Grants temporary read access to exported CSV files for the share sheet. -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+    </application>
+</manifest>
