@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TouchLab</string>
+    <string name="consent_title">Research consent</string>
+    <string name="consent_body">TouchLab records interaction data only inside this app after you opt in. Nothing is collected from other apps, and you can stop or delete data at any time.</string>
+</resources>
