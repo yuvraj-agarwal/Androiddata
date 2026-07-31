@@ -45,18 +45,36 @@ app/src/main/java/com/consentfirst/analytics/
 └── ui/                         Consent, Dashboard (heatmap), Privacy controls
 ```
 
-## Build
+## Download a prebuilt APK (no local toolchain needed)
 
-Requires JDK 17 and the Android SDK (compileSdk 34).
+A GitHub Actions workflow ([`.github/workflows/build.yml`](.github/workflows/build.yml))
+builds the APK automatically. Two ways to get it:
+
+1. **From any build run (artifact):** open the repo's **Actions** tab → click the
+   latest **Build APK** run → download the **`app-debug-apk`** artifact at the
+   bottom. Unzip it to get `app-debug.apk`.
+2. **From a Release (one-click, browser-friendly):** push a tag and the workflow
+   attaches the APK to a GitHub Release:
+   ```bash
+   git tag v1.0 && git push origin v1.0
+   ```
+   The APK then appears under **Releases** for direct download.
+
+Install it on your phone by allowing "install from unknown sources", or over USB
+with `adb install app-debug.apk`. This is an **unsigned debug build for your own
+testing** — not a Play Store release.
+
+## Build locally
+
+Requires JDK 17 and the Android SDK (compileSdk 34). The Gradle wrapper is
+committed, so:
 
 ```bash
-# Generate the Gradle wrapper if it isn't present, then build:
-gradle wrapper --gradle-version 8.7
 ./gradlew assembleDebug
 ```
 
-The build intentionally pulls in no networking or third-party analytics
-dependencies.
+The output APK is at `app/build/outputs/apk/debug/app-debug.apk`. The build
+intentionally pulls in no networking or third-party analytics dependencies.
 
 ## Extending this responsibly
 
