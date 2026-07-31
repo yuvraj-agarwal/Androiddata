@@ -1,0 +1,7 @@
+// Top-level build file. Configuration common to all sub-projects/modules
+// is declared here; module-specific settings live in each module's build file.
+plugins {
+    alias(libs.plugins.android.application) apply false
+    alias(libs.plugins.kotlin.android) apply false
+    alias(libs.plugins.kotlin.compose) apply false
+}

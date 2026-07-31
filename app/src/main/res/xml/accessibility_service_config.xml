@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Accessibility service declaration (initial config).
+
+    The Android 14+ capabilities that make this a system-wide input recorder —
+    FLAG_SEND_MOTION_EVENTS and the touchscreen/stylus/mouse/touchpad motion-
+    event sources — are applied at runtime via setServiceInfo() in
+    onServiceConnected(), because those APIs only exist on API 34+ and must be
+    guarded. Declaring them here would risk an aapt error on the enum values, so
+    only the stable baseline attributes are declared in XML.
+-->
+<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:accessibilityEventTypes="typeViewClicked|typeViewLongClicked|typeViewScrolled|typeViewFocused|typeTouchInteractionStart|typeTouchInteractionEnd|typeGestureDetectionStart|typeGestureDetectionEnd"
+    android:accessibilityFeedbackType="feedbackGeneric"
+    android:accessibilityFlags="flagDefault|flagReportViewIds|flagIncludeNotImportantViews"
+    android:canRetrieveWindowContent="true"
+    android:description="@string/accessibility_service_description"
+    android:notificationTimeout="0"
+    android:settingsActivity="com.maxtouch.logger.MainActivity"
+    android:summary="@string/accessibility_service_summary" />
