@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">MaxTouch Logger</string>
+
+    <string name="accessibility_service_label">MaxTouch Logger — system-wide touch capture</string>
+    <string name="accessibility_service_summary">Records full-fidelity touch/pointer motion events across the whole device for testing and research.</string>
+    <string name="accessibility_service_description">MaxTouch Logger uses the accessibility motion-event API to observe touch, stylus, mouse and touchpad input across every app so it can record high-resolution input traces (coordinates, pressure, size, tilt, tool type and all historical samples). It never reads screen text for logging and only records while you start a capture session. Use only on a device you own or are authorized to instrument.</string>
+
+    <!-- Notification channel -->
+    <string name="channel_capture_name">Capture status</string>
+    <string name="channel_capture_desc">Ongoing notification shown while a touch-capture session is recording.</string>
+    <string name="notif_capturing_title">Recording touch input</string>
+    <string name="notif_idle_title">Touch capture armed</string>
+</resources>

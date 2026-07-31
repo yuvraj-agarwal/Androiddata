@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- Logs are written under the app-specific external files dir so they can
+         be shared via FileProvider without any storage permission. -->
+    <external-files-path
+        name="touch_logs"
+        path="touch_logs/" />
+    <files-path
+        name="internal_logs"
+        path="touch_logs/" />
+</paths>

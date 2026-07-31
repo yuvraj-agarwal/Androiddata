@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Compose supplies the real theme at runtime; this base theme only needs
+         to be a Material 3 no-action-bar theme so the splash/window is styled
+         before Compose takes over. -->
+    <style name="Theme.MaxTouchLogger" parent="android:Theme.Material.NoActionBar">
+        <item name="android:statusBarColor">#0B1021</item>
+        <item name="android:navigationBarColor">#0B1021</item>
+        <item name="android:windowBackground">#0B1021</item>
+    </style>
+</resources>
