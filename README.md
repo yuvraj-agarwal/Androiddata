@@ -65,7 +65,7 @@ Requires Android Studio (Koala or newer) or a machine with the Android SDK
 ./gradlew :app:installDebug         # build + install on a connected device
 ```
 
-The Gradle wrapper (8.9) is included. If your machine has no `ANDROID_HOME`,
+The Gradle wrapper (8.11.1) is included. If your machine has no `ANDROID_HOME`,
 create `local.properties` with `sdk.dir=/path/to/Android/sdk`.
 
 ## Enable on device
