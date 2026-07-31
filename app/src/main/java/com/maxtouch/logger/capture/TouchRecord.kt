@@ -72,7 +72,8 @@ object MotionNames {
         MotionEvent.TOOL_TYPE_STYLUS -> "stylus"
         MotionEvent.TOOL_TYPE_MOUSE -> "mouse"
         MotionEvent.TOOL_TYPE_ERASER -> "eraser"
-        MotionEvent.TOOL_TYPE_PALM -> "palm"
+        // TOOL_TYPE_PALM (5) is @hide / SystemApi — map by value.
+        5 -> "palm"
         MotionEvent.TOOL_TYPE_UNKNOWN -> "unknown"
         else -> "type_$type"
     }
